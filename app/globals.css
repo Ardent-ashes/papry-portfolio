@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito:wght@300;400;500;600&family=Dancing+Script:wght@500;600&display=swap');
+
+:root {
+  --cream: #fdf6f0;
+  --blush: #f2c4c4;
+  --blush-light: #fce8e8;
+  --blush-deep: #e8a0a0;
+  --rose: #d4737a;
+  --brown: #7a4f4f;
+  --warm: #b07070;
+  --text: #4a3030;
+  --muted: #9a7070;
+  --card: #fff9f7;
+  --border: #f0d8d8;
+  --peach: #faebd7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--blush-deep);
+  border-radius: 4px;
+}
+
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+/* Blob animation */
+@keyframes blobFloat {
+  0%, 100% { border-radius: 60% 40% 55% 45% / 50% 55% 45% 50%; }
+  33%       { border-radius: 45% 55% 40% 60% / 55% 45% 55% 45%; }
+  66%       { border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%; }
+}
+
+.blob-animate {
+  animation: blobFloat 6s ease-in-out infinite;
+}
+
+/* Pulse dot */
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.75); }
+}
+.pulse-dot {
+  animation: pulse 2s ease-in-out infinite;
+}
