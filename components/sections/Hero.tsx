@@ -1,7 +1,5 @@
 'use client'
 
-import Image from 'next/image'
-
 export default function Hero() {
   return (
     <section
@@ -9,7 +7,7 @@ export default function Hero() {
       style={{
         minHeight: '90vh',
         display: 'grid',
-        gridTemplateColumns: '1fr 420px',
+        gridTemplateColumns: '1fr',
         alignItems: 'center',
         gap: '4rem',
         padding: '8rem 5rem 0',
@@ -112,79 +110,6 @@ export default function Hero() {
         >
           <a href="#projects" className="btn-rose">See My Work</a>
           <a href="#contact" className="btn-outline">Say Hello 👋</a>
-        </div>
-      </div>
-
-      {/* Photo */}
-      <div
-        style={{
-          position: 'relative',
-          zIndex: 1,
-          display: 'flex',
-          justifyContent: 'center',
-          animation: 'fadeUp 0.7s 0.4s ease both',
-        }}
-      >
-        <div
-          className="blob-animate"
-          style={{
-            width: '340px',
-            height: '380px',
-            borderRadius: '60% 40% 55% 45% / 50% 55% 45% 50%',
-            background: 'linear-gradient(145deg, var(--blush-light) 0%, var(--blush) 60%, var(--blush-deep) 100%)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            position: 'relative',
-            boxShadow: '0 20px 60px rgba(212,115,122,0.2)',
-          }}
-        >
-          {/* 
-            TO ADD YOUR PHOTO:
-            1. Put your image in the /public folder, e.g. /public/papry.jpg
-            2. Replace the div below with:
-               <Image src="/papry.jpg" alt="Papry Rahman" width={280} height={320}
-                 style={{ borderRadius: '50% 40% 50% 40% / 45% 50% 45% 50%', objectFit: 'cover' }} />
-          */}
-          <div
-            style={{
-              width: '280px', height: '320px',
-              borderRadius: '50% 40% 50% 40% / 45% 50% 45% 50%',
-              background: 'linear-gradient(180deg, #f5d5d5 0%, #e8b0b0 100%)',
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: '0.5rem',
-            }}
-          >
-            <span style={{ fontSize: '4rem' }}>🌸</span>
-            <span style={{ fontSize: '13px', color: 'var(--warm)', fontWeight: 500 }}>Your photo here</span>
-            <span style={{ fontSize: '11px', color: 'var(--warm)', opacity: 0.6, fontStyle: 'italic' }}>
-              replace with your image
-            </span>
-          </div>
-
-          {/* Badge */}
-          <div
-            style={{
-              position: 'absolute',
-              bottom: '10px', right: '-10px',
-              background: 'white',
-              borderRadius: '50px',
-              padding: '0.5rem 1rem',
-              fontSize: '12px',
-              fontWeight: 600,
-              color: 'var(--rose)',
-              boxShadow: '0 4px 16px rgba(0,0,0,0.1)',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '0.4rem',
-              border: '1px solid var(--border)',
-            }}
-          >
-            ✦ 3.79 CGPA
-          </div>
         </div>
       </div>
 
