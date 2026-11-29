@@ -25,7 +25,7 @@ const projects: {
     emoji: '🏭',
     type: 'Web · AI · Full Stack',
     title: 'Meguri',
-    desc: 'AI-powered B2B marketplace matching industrial surplus suppliers with manufacturers by material grade, dimensions and delivered cost. Features a multilingual AI listing assistant (English, Bangla, Japanese) with an offline fallback, atomic inventory updates in PL/pgSQL, automated tests and CI/CD. I led the development.',
+    desc: 'AI-powered B2B marketplace connecting industrial surplus suppliers with manufacturers, with a multilingual AI listing assistant (English, Bangla, Japanese). I led the development.',
     tags: ['LLM APIs', 'FastAPI', 'Supabase', 'Next.js'],
     link: 'https://github.com/Ardent-ashes/Monoloop',
   },

@@ -11,7 +11,7 @@ export default function About() {
       <FadeIn>
         <div>
           {[
-            { id: 0, content: <span>Hi! I&apos;m <strong style={{ color: 'var(--brown)' }}>Papry</strong>, a final-year Computer Science &amp; Engineering student at the University of Dhaka. My research interests lie in <strong style={{ color: 'var(--brown)' }}>Large Language Models, Natural Language Processing and Artificial Intelligence</strong>, where I draw on mathematical foundations and algorithmic thinking to tackle complex, data-driven problems from the real world.</span> },
+            { id: 0, content: <span>Hi! I&apos;m <strong style={{ color: 'var(--brown)' }}>Papry</strong>, a final-year Computer Science &amp; Engineering student at the University of Dhaka. My research focuses on <strong style={{ color: 'var(--brown)' }}>Natural Language Processing, LLM evaluation and responsible AI</strong>: making sure language models are fair, well evaluated and genuinely useful to everyone who relies on them.</span> },
             { id: 1, content: <span>Alongside research, I build software end to end, from FastAPI backends and PostgreSQL databases to web and mobile apps in Next.js and Flutter. I&apos;m the first author of a paper accepted at <strong style={{ color: 'var(--brown)' }}>Findings of EACL 2027</strong>, and I led my team to win the <strong style={{ color: 'var(--brown)' }}>Nagasaki–Bangladesh Hackathon 2026</strong>. Beyond the code, I care deeply about <strong style={{ color: 'var(--brown)' }}>making tech more accessible</strong>, especially for girls and kids.</span> },
             { id: 2, content: <span>When I&apos;m not at my laptop, you&apos;ll find me reading, drawing, dancing, baking, or listening to music. 🌸</span> },
           ].map((item) => (

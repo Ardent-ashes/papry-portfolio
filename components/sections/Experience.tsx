@@ -9,7 +9,7 @@ const timeline = [
     date: 'August 2025 – Present',
     role: 'Undergraduate Researcher, AI Research & Development',
     company: 'Cognitive Agents and Interaction Lab (CAIL) · University of Dhaka',
-    desc: 'Built automated LLM evaluation pipelines in Python (PyTorch, Hugging Face Transformers) on a GPU server to audit model fairness and response quality across user groups. This work led to a first-author paper accepted to Findings of EACL 2027. The lab is led by Dr. Md Mosaddek Khan.',
+    desc: 'Researching ethical and responsible AI with a focus on LLMs, including fairness evaluation, bias auditing and alignment. Built automated LLM evaluation pipelines in Python (PyTorch, Hugging Face Transformers) to audit model fairness and response quality across user groups, leading to a first-author paper accepted to Findings of EACL 2027. The lab is led by Dr. Md Mosaddek Khan.',
   },
   {
     icon: '🌱',
