@@ -4,12 +4,12 @@ import FadeIn from '@/components/FadeIn'
 import SectionHeader from '@/components/SectionHeader'
 
 const categories = [
-  { icon: '💬', title: 'Languages', skills: ['Python', 'C', 'C++', 'Java', 'JavaScript', 'Dart'] },
-  { icon: '🎨', title: 'Frontend', skills: ['React.js', 'Next.js', 'Flutter', 'HTML/CSS', 'Node.js'] },
-  { icon: '🗄️', title: 'Backend & DB', skills: ['FastAPI', 'PostgreSQL', 'Supabase', 'MySQL'] },
-  { icon: '🤖', title: 'Machine Learning', skills: ['TensorFlow', 'CNNs', 'GNNs', 'NLP', 'LLMs', 'Deep Learning'] },
-  { icon: '🔧', title: 'Dev Tools', skills: ['GitHub', 'Docker', 'Linux'] },
-  { icon: '🔬', title: 'Research Areas', skills: ['NLP', 'LLM', 'Small Molecules', 'Graph Neural Networks'] },
+  { icon: '💬', title: 'Languages', skills: ['Python', 'Java', 'C', 'C++', 'JavaScript', 'TypeScript', 'Dart', 'Rust', 'SQL'] },
+  { icon: '⚙️', title: 'Backend', skills: ['FastAPI', 'Node.js', 'REST APIs', 'Pydantic', 'SQLAlchemy (async)', 'JWT Auth', 'TCP/HTTP Sockets', 'Multithreading'] },
+  { icon: '🎨', title: 'Frontend & Mobile', skills: ['Next.js', 'React.js', 'Tailwind CSS', 'TanStack Query', 'shadcn/ui', 'Flutter', 'JavaFX', 'Figma'] },
+  { icon: '🗄️', title: 'Databases', skills: ['PostgreSQL', 'PL/pgSQL', 'Row-Level Security', 'Supabase', 'MySQL', 'SQLite'] },
+  { icon: '🤖', title: 'AI / ML', skills: ['PyTorch', 'TensorFlow', 'Hugging Face Transformers', 'LLM APIs', 'RAG', 'DPO', 'LLM Evaluation'] },
+  { icon: '🔧', title: 'DevOps & Tools', skills: ['Git', 'GitHub', 'GitHub Actions (CI/CD)', 'Docker', 'Linux', 'Render', 'Vercel', 'pytest', 'Vitest'] },
 ]
 
 export default function Skills() {
@@ -25,7 +25,7 @@ export default function Skills() {
           left: '-10%',
           width: '40%',
           height: '80%',
-          background: 'radial-gradient(circle, rgba(212,115,122,0.03) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(var(--accent-rgb),0.03) 0%, transparent 70%)',
           borderRadius: '50% 100% 50% 100%',
           pointerEvents: 'none',
           zIndex: 0
@@ -77,7 +77,7 @@ export default function Skills() {
                 <div>
                   <h4 style={{
                     fontFamily: "'Playfair Display', serif",
-                    fontSize: '1.25rem',
+                    fontSize: '1.35rem',
                     fontWeight: 600,
                     color: 'var(--text)',
                     margin: 0,
@@ -111,7 +111,7 @@ export default function Skills() {
                       color: 'var(--warm)',
                       borderRadius: '50px',
                       padding: '0.45rem 1.1rem',
-                      fontSize: '13px',
+                      fontSize: '17px',
                       fontWeight: 500,
                       border: '1px solid var(--border)',
                       transition: 'all 0.3s ease',
@@ -130,7 +130,7 @@ export default function Skills() {
           .skill-group:hover .icon-spotlight {
             transform: scale(1.1) rotate(10deg);
             border-color: var(--rose);
-            box-shadow: 0 12px 25px rgba(212,115,122,0.12);
+            box-shadow: 0 12px 25px rgba(var(--accent-rgb),0.12);
           }
           .skill-group:hover .skill-pill {
             background: white !important;
@@ -139,7 +139,7 @@ export default function Skills() {
             transform: translateY(-2px);
           }
           @media (max-width: 1024px) {
-            .skill-pill { font-size: 12px; }
+            .skill-pill { font-size: 15px; }
           }
         `}</style>
       </FadeIn>

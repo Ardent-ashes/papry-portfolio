@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 
 const links = [
   { href: '#about',       label: 'About' },
+  { href: '#research',    label: 'Research' },
   { href: '#education',   label: 'Education' },
   { href: '#skills',      label: 'Skills' },
   { href: '#projects',    label: 'Projects' },
@@ -32,7 +33,7 @@ export default function Navbar() {
         justifyContent: 'space-between',
         alignItems: 'center',
         padding: '1.1rem 4rem',
-        background: scrolled ? 'rgba(253,246,240,0.95)' : 'rgba(253,246,240,0.85)',
+        background: scrolled ? 'rgba(var(--bg-rgb),0.95)' : 'rgba(var(--bg-rgb),0.85)',
         backdropFilter: 'blur(16px)',
         borderBottom: '1px solid var(--border)',
         transition: 'background 0.3s',
@@ -43,7 +44,8 @@ export default function Navbar() {
         href="#hero"
         style={{
           fontFamily: "'Dancing Script', cursive",
-          fontSize: '1.8rem',
+          fontSize: '2.2rem',
+          fontWeight: 700,
           color: 'var(--rose)',
           textDecoration: 'none',
         }}
@@ -55,7 +57,7 @@ export default function Navbar() {
       <ul
         style={{
           display: 'flex',
-          gap: '2.2rem',
+          gap: '2rem',
           listStyle: 'none',
         }}
         className="nav-desktop"
@@ -65,16 +67,16 @@ export default function Navbar() {
             <a
               href={l.href}
               style={{
-                color: 'var(--muted)',
+                color: 'var(--brown)',
                 textDecoration: 'none',
-                fontSize: '13px',
-                fontWeight: 500,
+                fontSize: '17px',
+                fontWeight: 700,
                 letterSpacing: '0.06em',
                 transition: 'color 0.25s',
                 position: 'relative',
               }}
               onMouseEnter={(e) => ((e.target as HTMLElement).style.color = 'var(--rose)')}
-              onMouseLeave={(e) => ((e.target as HTMLElement).style.color = 'var(--muted)')}
+              onMouseLeave={(e) => ((e.target as HTMLElement).style.color = 'var(--brown)')}
             >
               {l.label}
             </a>
@@ -121,10 +123,10 @@ export default function Navbar() {
               href={l.href}
               onClick={() => setMenuOpen(false)}
               style={{
-                color: 'var(--muted)',
+                color: 'var(--brown)',
                 textDecoration: 'none',
-                fontSize: '15px',
-                fontWeight: 500,
+                fontSize: '18px',
+                fontWeight: 700,
               }}
             >
               {l.label}
@@ -134,7 +136,7 @@ export default function Navbar() {
       )}
 
       <style>{`
-        @media (max-width: 768px) {
+        @media (max-width: 1200px) {
           .nav-desktop { display: none !important; }
           .nav-mobile-btn { display: block !important; }
         }

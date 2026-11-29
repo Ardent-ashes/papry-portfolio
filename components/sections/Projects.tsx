@@ -3,54 +3,79 @@
 import FadeIn from '@/components/FadeIn'
 import SectionHeader from '@/components/SectionHeader'
 
-const projects = [
+const projects: {
+  emoji: string
+  type: string
+  title: string
+  desc: string
+  tags: string[]
+  link?: string
+  linkLabel?: string
+}[] = [
   {
-    emoji: '🍳',
-    type: 'Mobile · Android',
-    title: 'Kitchen Mate',
-    desc: 'Real-time cooking app with a community platform for sharing recipes and cooking experiences.',
-    tags: ['Flutter', 'Supabase', 'Python', 'ClarifAI'],
-    link: 'https://github.com/yourusername/kitchen-mate', // 🔁 replace with your actual link
+    emoji: '🔊',
+    type: 'Research · Dataset & ML',
+    title: 'NoisySoundBD',
+    desc: 'Geotagged urban noise dataset of audio clips from Dhaka, recorded with our Android app SoundTag, with ML baselines for classifying traffic, construction and other noise sources.',
+    tags: ['Python', 'SVM', 'Random Forest', 'MFCC', 'Android'],
+    link: 'https://doi.org/10.17632/y35mpdn2jt.1',
+    linkLabel: 'View Dataset →',
+  },
+  {
+    emoji: '🏭',
+    type: 'Web · AI · Full Stack',
+    title: 'Meguri',
+    desc: 'AI-powered B2B marketplace matching industrial surplus suppliers with manufacturers by material grade, dimensions and delivered cost. Features a multilingual AI listing assistant (English, Bangla, Japanese) with an offline fallback, atomic inventory updates in PL/pgSQL, automated tests and CI/CD. I led the development.',
+    tags: ['LLM APIs', 'FastAPI', 'Supabase', 'Next.js'],
+    link: 'https://github.com/Ardent-ashes/Monoloop',
   },
   {
     emoji: '🍱',
     type: 'Web · Full Stack',
     title: 'TiffinTime',
-    desc: 'Lunch subscription platform connecting students with local home cooks for healthy, affordable campus meals.',
-    tags: ['Next.js', 'FastAPI', 'Supabase', 'SSLCommerz'],
-    link: 'https://github.com/yourusername/tiffintime',
+    desc: 'Subscription platform connecting students with local home cooks for affordable, healthy meals at campus pickup points, with full CRUD for meals, plans and orders, a FastAPI REST backend, a Next.js frontend and SSLCommerz payments.',
+    tags: ['FastAPI', 'Supabase', 'SSLCommerz', 'Next.js'],
+    link: 'https://github.com/Ardent-ashes/TiffinTime',
+  },
+  {
+    emoji: '🍳',
+    type: 'Mobile · Android',
+    title: 'KitchenMate',
+    desc: 'Smart cooking app that suggests recipes from the ingredients you have using Clarifai photo recognition, with grocery lists, multiple cooking timers, a cooking community and offline access to saved recipes.',
+    tags: ['Flutter', 'Dart', 'Clarifai', 'Supabase'],
+    link: 'https://github.com/Ardent-ashes/Android-Project-Pink-Flag',
   },
   {
     emoji: '♻️',
     type: 'Web · Database',
     title: 'ReSync',
-    desc: 'Web app for recycling and garbage management to encourage sustainable waste practices.',
-    tags: ['Next.js', 'TypeScript', 'Supabase'],
-    link: 'https://github.com/yourusername/resync',
+    desc: 'Database-driven web app to track and optimize recycling and waste management on a relational PostgreSQL schema, with Supabase authentication, real-time statistics and a responsive Tailwind CSS and shadcn/ui interface.',
+    tags: ['SQL', 'PostgreSQL', 'Supabase', 'Next.js'],
+    link: 'https://github.com/Ardent-ashes/Recycle-Manager',
   },
   {
     emoji: '💬',
     type: 'Desktop · Networking',
     title: 'DevConnect',
-    desc: 'Communication platform with messaging, file sharing, and collaborative code editing over TCP/HTTP.',
-    tags: ['Python', 'TCP/HTTP'],
-    link: 'https://github.com/yourusername/devconnect',
-  },
-  {
-    emoji: '🎮',
-    type: 'Game · SDL',
-    title: 'Puzzle Mania',
-    desc: 'Engaging puzzle game built with the SDL graphics framework in C and C++.',
-    tags: ['C', 'C++', 'SDL'],
-    link: 'https://github.com/yourusername/puzzle-mania',
+    desc: 'Communication platform built from raw protocols: a multithreaded TCP socket chat server (broadcast, private and group chat with persistent history), an HTTP file-transfer server, and a collaborative code editor for Python, JS, Java, C and C++.',
+    tags: ['TCP Sockets', 'HTTP', 'Python', 'SQLite'],
+    link: 'https://github.com/Ardent-ashes/DevConnect',
   },
   {
     emoji: '📚',
     type: 'Desktop · OOP',
     title: 'Teacher-Student Portal',
-    desc: 'Web-based classroom management portal for teachers and students with full CRUD functionality.',
+    desc: 'Desktop portal where teachers and students manage academic workflows on one platform, structured around core OOP principles with a JavaFX interface and a MySQL database.',
     tags: ['Java', 'JavaFX', 'MySQL'],
-    link: 'https://github.com/yourusername/student-portal',
+    link: 'https://github.com/Ardent-ashes/OOP_Project_2024',
+  },
+  {
+    emoji: '🎮',
+    type: 'Game · SDL',
+    title: 'Puzzle Mania',
+    desc: 'Interactive 2D puzzle game built in C and C++ with SDL, implementing the core game loop, rendering, input handling and state management.',
+    tags: ['C', 'C++', 'SDL'],
+    link: 'https://github.com/Ardent-ashes/puzzlemania',
   },
 ]
 
@@ -79,7 +104,7 @@ export default function Projects() {
               }}
               onMouseEnter={(e) => {
                 ; (e.currentTarget as HTMLElement).style.transform = 'translateY(-5px)'
-                  ; (e.currentTarget as HTMLElement).style.boxShadow = '0 16px 50px rgba(212,115,122,0.15)'
+                  ; (e.currentTarget as HTMLElement).style.boxShadow = '0 16px 50px rgba(var(--accent-rgb),0.15)'
               }}
               onMouseLeave={(e) => {
                 ; (e.currentTarget as HTMLElement).style.transform = ''
@@ -106,20 +131,17 @@ export default function Projects() {
                 }}
               >
                 {p.emoji}
-                <span style={{ fontSize: '11px', color: 'var(--warm)', opacity: 0.6, fontStyle: 'italic', fontFamily: 'Nunito, sans-serif' }}>
-                  image coming soon
-                </span>
               </div>
 
               {/* Card body */}
               <div style={{ padding: '1.5rem 1.8rem 1.8rem' }}>
-                <div style={{ fontSize: '11px', color: 'var(--rose)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '0.4rem' }}>
+                <div style={{ fontSize: '14px', color: 'var(--rose)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '0.4rem' }}>
                   {p.type}
                 </div>
-                <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.15rem', color: 'var(--text)', marginBottom: '0.5rem' }}>
+                <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.4rem', color: 'var(--text)', marginBottom: '0.5rem' }}>
                   {p.title}
                 </h3>
-                <p style={{ color: 'var(--muted)', fontSize: '13px', lineHeight: 1.7, marginBottom: '1rem' }}>
+                <p style={{ color: 'var(--muted)', fontSize: '17px', lineHeight: 1.7, marginBottom: '1rem' }}>
                   {p.desc}
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', marginBottom: '1.2rem' }}>
@@ -131,7 +153,7 @@ export default function Projects() {
                         color: 'var(--warm)',
                         borderRadius: '50px',
                         padding: '0.2rem 0.7rem',
-                        fontSize: '11px',
+                        fontSize: '14px',
                         border: '1px solid var(--border)',
                       }}
                     >
@@ -139,28 +161,30 @@ export default function Projects() {
                     </span>
                   ))}
                 </div>
-                <a
-                  href={p.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '0.5rem',
-                    color: 'var(--rose)',
-                    fontSize: '13px',
-                    fontWeight: 600,
-                    textDecoration: 'none',
-                    border: '1.5px solid var(--blush-deep)',
-                    borderRadius: '50px',
-                    padding: '0.5rem 1.2rem',
-                    transition: 'all 0.2s',
-                  }}
-                  onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.background = 'var(--blush-light)')}
-                  onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.background = 'transparent')}
-                >
-                  Explore →
-                </a>
+                {p.link && (
+                  <a
+                    href={p.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '0.5rem',
+                      color: 'var(--rose)',
+                      fontSize: '17px',
+                      fontWeight: 600,
+                      textDecoration: 'none',
+                      border: '1.5px solid var(--blush-deep)',
+                      borderRadius: '50px',
+                      padding: '0.5rem 1.2rem',
+                      transition: 'all 0.2s',
+                    }}
+                    onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.background = 'var(--blush-light)')}
+                    onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.background = 'transparent')}
+                  >
+                    {p.linkLabel ?? 'Source Code →'}
+                  </a>
+                )}
               </div>
             </div>
           ))}

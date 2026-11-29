@@ -6,8 +6,14 @@ import SectionHeader from '@/components/SectionHeader'
 const achievements = [
   {
     icon: '🏆',
+    title: 'Champion — Nagasaki–Bangladesh Hackathon 2026',
+    desc: 'Led Team CodeForCause to first place as team lead.',
+    gold: true,
+  },
+  {
+    icon: '🚩',
     title: 'Champion — DUCTF 2024',
-    desc: '1st place in the Capture the Flag competition organized by University of Dhaka.',
+    desc: '1st place in the Capture the Flag (cybersecurity) competition organized by University of Dhaka.',
     gold: true,
   },
   {
@@ -18,7 +24,7 @@ const achievements = [
   },
   {
     icon: '🥈',
-    title: 'Runners Up — DU Research Poster 2023',
+    title: 'Runner-up — DU Research Poster 2023',
     desc: 'Research poster on Machine Learning recognized by DU Research Society.',
     gold: false,
   },
@@ -71,7 +77,7 @@ export default function Achievements() {
                 onMouseEnter={(e) => {
                   const el = e.currentTarget as HTMLElement;
                   el.style.transform = 'translateY(-8px)';
-                  el.style.boxShadow = '0 15px 40px rgba(212,115,122,0.18)';
+                  el.style.boxShadow = '0 15px 40px rgba(var(--accent-rgb),0.18)';
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget as HTMLElement;
@@ -83,9 +89,9 @@ export default function Achievements() {
                 <h3
                   style={{
                     fontFamily: "'Playfair Display', serif",
-                    fontSize: '1.1rem',
+                    fontSize: '1.35rem',
                     color: a.gold ? 'transparent' : 'var(--text)',
-                    background: a.gold ? 'linear-gradient(135deg, #f6d365, #fda085)' : undefined,
+                    background: a.gold ? 'linear-gradient(135deg, #b07d12, #a0522d)' : undefined,
                     WebkitBackgroundClip: a.gold ? 'text' : undefined,
                     WebkitTextFillColor: a.gold ? 'transparent' : undefined,
                     backgroundClip: a.gold ? 'text' : undefined,
@@ -95,7 +101,7 @@ export default function Achievements() {
                 >
                   {a.title}
                 </h3>
-                <p style={{ color: 'var(--muted)', fontSize: '13px', lineHeight: 1.6 }}>{a.desc}</p>
+                <p style={{ color: 'var(--muted)', fontSize: '17px', lineHeight: 1.6 }}>{a.desc}</p>
               </div>
             ))}
           </div>

@@ -8,8 +8,8 @@ const education = [
     icon: '🎓',
     year: '2022 — Present',
     degree: 'B.Sc in Computer Science & Engineering',
-    school: 'University of Dhaka · 3rd Year, 2nd Semester',
-    badge: '⭐ 3.79 / 4.00 CGPA',
+    school: 'University of Dhaka · 4th Year, 2nd Semester',
+    badge: '⭐ 3.81 / 4.00 CGPA',
   },
   {
     icon: '📖',
@@ -44,7 +44,7 @@ export default function Education() {
               }}
               onMouseEnter={(el) => {
                 ; (el.currentTarget as HTMLElement).style.transform = 'translateY(-3px)'
-                  ; (el.currentTarget as HTMLElement).style.boxShadow = '0 10px 35px rgba(212,115,122,0.13)'
+                  ; (el.currentTarget as HTMLElement).style.boxShadow = '0 10px 35px rgba(var(--accent-rgb),0.13)'
               }}
               onMouseLeave={(el) => {
                 ; (el.currentTarget as HTMLElement).style.transform = ''
@@ -62,13 +62,13 @@ export default function Education() {
               />
               <div style={{ fontSize: '2rem', flexShrink: 0 }}>{e.icon}</div>
               <div>
-                <div style={{ fontSize: '11px', color: 'var(--rose)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '0.3rem' }}>
+                <div style={{ fontSize: '14px', color: 'var(--rose)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '0.3rem' }}>
                   {e.year}
                 </div>
-                <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.1rem', color: 'var(--text)', marginBottom: '0.2rem' }}>
+                <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.35rem', color: 'var(--text)', marginBottom: '0.2rem' }}>
                   {e.degree}
                 </h3>
-                <div style={{ color: 'var(--muted)', fontSize: '13px', marginBottom: '0.5rem' }}>{e.school}</div>
+                <div style={{ color: 'var(--muted)', fontSize: '17px', marginBottom: '0.5rem' }}>{e.school}</div>
                 <span
                   style={{
                     display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
@@ -76,7 +76,7 @@ export default function Education() {
                     border: '1px solid var(--border)',
                     borderRadius: '50px',
                     padding: '0.2rem 0.8rem',
-                    fontSize: '12px',
+                    fontSize: '15px',
                     color: 'var(--rose)',
                     fontWeight: 600,
                   }}

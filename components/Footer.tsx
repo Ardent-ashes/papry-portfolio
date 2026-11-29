@@ -8,11 +8,11 @@ export default function Footer() {
         justifyContent: 'space-between',
         alignItems: 'center',
         color: 'var(--muted)',
-        fontSize: '12px',
+        fontSize: '15px',
         background: 'var(--cream)',
       }}
     >
-      <span>© 2025 Papry Rahman</span>
+      <span>© 2026 Papry Rahman</span>
       <span
         style={{
           fontFamily: "'Dancing Script', cursive",

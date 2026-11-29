@@ -21,7 +21,7 @@ export default function Hero() {
         style={{
           position: 'absolute', top: '-100px', right: '-100px',
           width: '600px', height: '600px',
-          background: 'radial-gradient(circle, rgba(242,196,196,0.35) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(var(--soft-rgb),0.35) 0%, transparent 70%)',
           borderRadius: '50%', pointerEvents: 'none',
         }}
       />
@@ -84,19 +84,19 @@ export default function Hero() {
               flexShrink: 0,
             }}
           />
-          CS Student · Full Stack Developer · ML Enthusiast
+          CS Student · Full Stack Developer · Research Enthusiast
         </div>
 
         <p
           style={{
             color: 'var(--muted)',
             maxWidth: '480px',
-            fontSize: '14.5px',
+            fontSize: '17.5px',
             marginBottom: '2.5rem',
             animation: 'fadeUp 0.6s 0.55s ease both',
           }}
         >
-          A 3rd-year Computer Science student at University of Dhaka who loves building
+          A final-year Computer Science student at University of Dhaka who loves building
           things, solving problems, and making technology a little more human. ✨
         </p>
 
@@ -120,26 +120,26 @@ export default function Hero() {
         }
         .btn-rose {
           padding: 0.75rem 1.8rem;
-          borderRadius: 50px;
-          fontFamily: 'Nunito', sans-serif;
-          fontSize: 13px;
-          fontWeight: 600;
-          letterSpacing: 0.05em;
+          border-radius: 50px;
+          font-family: 'Nunito', sans-serif;
+          font-size: 15.5px;
+          font-weight: 600;
+          letter-spacing: 0.05em;
           cursor: pointer;
-          textDecoration: none;
+          text-decoration: none;
           display: inline-block;
           background: var(--rose);
           color: white;
           border: none;
-          boxShadow: 0 4px 20px rgba(212,115,122,0.35);
+          box-shadow: 0 4px 20px rgba(var(--accent-rgb),0.35);
           transition: all 0.25s;
         }
-        .btn-rose:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(212,115,122,0.45); }
+        .btn-rose:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(var(--accent-rgb),0.45); }
         .btn-outline {
           padding: 0.75rem 1.8rem;
           border-radius: 50px;
           font-family: 'Nunito', sans-serif;
-          font-size: 13px;
+          font-size: 15.5px;
           font-weight: 600;
           letter-spacing: 0.05em;
           cursor: pointer;

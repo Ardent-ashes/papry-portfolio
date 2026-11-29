@@ -15,23 +15,23 @@ const hobbies = [
 const extras = [
   {
     icon: '🎓',
-    title: 'Student Club — [Your Club Name]',          // 🔁 Replace with your club
-    desc: 'Add your role and what the club does here!',
+    title: 'CSEDU Students\' Club',
+    desc: 'Executive Member (former Cultural Secretary), organizing departmental events. Hosted freshers\' receptions, VisionX 2025 (a national project and ideathon competition) and the GS-JTI Bangladesh Day seminar 2026.',
+  },
+  {
+    icon: '🤝',
+    title: 'Conference & Hackathon Volunteering',
+    desc: 'Coordinated session chairs at the IEEE COMPAS 2026 international conference (University of Dhaka, Oct 2026), and volunteered at Code Samurai 2022 & 2024, a Japan–Bangladesh joint hackathon.',
   },
   {
     icon: '🗣️',
-    title: 'Debate Club — Holy Cross College',
-    desc: 'Competed in inter-college debate competitions during Higher Secondary years.',
+    title: 'Debate & Cultural Activities',
+    desc: 'Parliamentary debate, recitation and art.',
   },
   {
     icon: '🔬',
     title: 'Science Club — Holy Cross College',
     desc: 'Science fairs and olympiads — multiple prizes in Chemistry & Biology.',
-  },
-  {
-    icon: '🤝',
-    title: 'Volunteer & Social Work',
-    desc: 'Passionate about giving back — add your volunteer work or NGO involvement here.',
   },
 ]
 
@@ -43,11 +43,11 @@ const goals = [
 ]
 
 const profiles = [
-  { icon: '🐙', label: 'GitHub', href: 'https://github.com/yourusername' },   // 🔁 Replace
-  { icon: '💼', label: 'LinkedIn', href: 'https://linkedin.com/in/yourusername' },
-  { icon: '⌨️', label: 'Codeforces', href: 'https://codeforces.com/profile/yourusername' },
-  { icon: '🧩', label: 'LeetCode', href: 'https://leetcode.com/yourusername' },
-  { icon: '⚔️', label: 'HackerRank', href: 'https://hackerrank.com/yourusername' },
+  { icon: '🐙', label: 'GitHub', href: 'https://github.com/Ardent-ashes' },
+  { icon: '💼', label: 'LinkedIn', href: 'https://www.linkedin.com/in/papry-rahman/' },
+  // { icon: '⌨️', label: 'Codeforces', href: 'https://codeforces.com/profile/yourusername' },  // 🔁 add your username, then uncomment
+  // { icon: '🧩', label: 'LeetCode', href: 'https://leetcode.com/yourusername' },  // 🔁 add your username, then uncomment
+  // { icon: '⚔️', label: 'HackerRank', href: 'https://hackerrank.com/yourusername' },  // 🔁 add your username, then uncomment
 ]
 
 export default function Personal() {
@@ -57,7 +57,7 @@ export default function Personal() {
 
       {/* Hobbies — 3×2 grid */}
       <FadeIn>
-        <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.3rem', color: 'var(--text)', marginBottom: '2.5rem', textAlign: 'center' }}>
+        <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.4rem', color: 'var(--text)', marginBottom: '2.5rem', textAlign: 'center' }}>
           Hobbies & Interests
         </h3>
 
@@ -85,7 +85,7 @@ export default function Personal() {
               onMouseEnter={(e) => {
                 const el = e.currentTarget as HTMLElement;
                 el.style.transform = 'translateY(-5px)';
-                el.style.boxShadow = '0 10px 0 var(--rose), 0 15px 30px rgba(212,115,122,0.1)';
+                el.style.boxShadow = '0 10px 0 var(--rose), 0 15px 30px rgba(var(--accent-rgb),0.1)';
                 el.style.borderColor = 'var(--rose)';
               }}
               onMouseLeave={(e) => {
@@ -97,7 +97,7 @@ export default function Personal() {
             >
               <div style={{ fontSize: '2.5rem', marginBottom: '0.4rem' }}>{h.icon}</div>
               <p style={{
-                fontSize: '11px',
+                fontSize: '14px',
                 fontWeight: 700,
                 color: 'var(--brown)',
                 textTransform: 'uppercase',
@@ -125,7 +125,7 @@ export default function Personal() {
 
       {/* Clubs & Extracurriculars — Soft Floating Labels */}
       <FadeIn delay={0.1}>
-        <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.3rem', color: 'var(--text)', marginBottom: '2.5rem' }}>
+        <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.4rem', color: 'var(--text)', marginBottom: '2.5rem' }}>
           Clubs & Extracurriculars
         </h3>
 
@@ -188,7 +188,7 @@ export default function Personal() {
                 <h4 style={{
                   fontWeight: 700,
                   color: 'var(--brown)',
-                  fontSize: '15px',
+                  fontSize: '17.5px',
                   marginBottom: '0.4rem',
                   display: 'flex',
                   alignItems: 'center',
@@ -196,16 +196,18 @@ export default function Personal() {
                   transition: 'color 0.3s ease'
                 }}>
                   {e.title}
-                  {i === 0 && <span style={{ fontSize: '11px', opacity: 0.7 }}>⭐</span>}
+                  {i === 0 && <span style={{ fontSize: '14px', opacity: 0.7 }}>⭐</span>}
                 </h4>
-                <p style={{
-                  color: 'var(--muted)',
-                  fontSize: '13.2px',
-                  lineHeight: 1.6,
-                  maxWidth: '320px'
-                }}>
-                  {e.desc}
-                </p>
+                {e.desc && (
+                  <p style={{
+                    color: 'var(--muted)',
+                    fontSize: '17px',
+                    lineHeight: 1.6,
+                    maxWidth: '320px'
+                  }}>
+                    {e.desc}
+                  </p>
+                )}
               </div>
             </div>
           ))}
@@ -218,7 +220,7 @@ export default function Personal() {
           }
           .extra-floating-item:hover .extra-icon-bubble {
             border-color: var(--rose);
-            box-shadow: 0 8px 20px rgba(212,115,122,0.15);
+            box-shadow: 0 8px 20px rgba(var(--accent-rgb),0.15);
             transform: translateY(-2px);
           }
           .extra-floating-item:hover h4 {
@@ -270,7 +272,7 @@ export default function Personal() {
           <div style={{ marginBottom: '2.5rem' }}>
             <p style={{
               color: 'var(--text)',
-              fontSize: '15px',
+              fontSize: '17.5px',
               lineHeight: 1.8,
               fontStyle: 'italic',
               opacity: 0.9,
@@ -278,7 +280,7 @@ export default function Personal() {
             }}>
               &quot;I believe that technology should be a bridge, not a barrier. My goal is to combine my technical research in AI/ML with a heartbeat of empathy — building tools that don&apos;t just solve problems, but genuinely improve the quality of human life while inspiring the next generation of girls to take their place in tech.&quot;
               <br />
-              <span style={{ fontSize: '13px', color: 'var(--warm)', fontWeight: 600, fontStyle: 'normal', marginTop: '0.5rem', display: 'block' }}>
+              <span style={{ fontSize: '17px', color: 'var(--warm)', fontWeight: 600, fontStyle: 'normal', marginTop: '0.5rem', display: 'block' }}>
                 — My Life Philosophy
               </span>
             </p>
@@ -297,11 +299,11 @@ export default function Personal() {
                   alignItems: 'flex-start',
                   gap: '0.8rem',
                   color: 'var(--muted)',
-                  fontSize: '13.5px',
+                  fontSize: '17px',
                   background: 'rgba(255,255,255,0.4)',
                   padding: '1.2rem',
                   borderRadius: '18px',
-                  border: '1px solid rgba(212,115,122,0.05)'
+                  border: '1px solid rgba(var(--accent-rgb),0.05)'
                 }}
               >
                 <span style={{
@@ -313,7 +315,7 @@ export default function Personal() {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  fontSize: '10px',
+                  fontSize: '13.5px',
                   flexShrink: 0,
                   marginTop: '1px'
                 }}>✦</span>

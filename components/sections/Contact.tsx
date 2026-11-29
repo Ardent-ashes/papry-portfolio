@@ -4,9 +4,9 @@ import FadeIn from '@/components/FadeIn'
 import SectionHeader from '@/components/SectionHeader'
 
 const socials = [
-  { icon: '🐙', label: 'GitHub', href: 'https://github.com/yourusername' },
-  { icon: '💼', label: 'LinkedIn', href: 'https://linkedin.com/in/yourusername' },
-  { icon: '⌨️', label: 'Codeforces', href: 'https://codeforces.com/profile/yourusername' },
+  { icon: '🐙', label: 'GitHub', href: 'https://github.com/Ardent-ashes' },
+  { icon: '💼', label: 'LinkedIn', href: 'https://www.linkedin.com/in/papry-rahman/' },
+  // { icon: '⌨️', label: 'Codeforces', href: 'https://codeforces.com/profile/yourusername' },  // 🔁 add your username, then uncomment
 ]
 
 export default function Contact() {
@@ -26,10 +26,10 @@ export default function Contact() {
             border: '1px solid var(--border)',
             borderRadius: '30px',
             padding: '3.5rem',
-            boxShadow: '0 10px 50px rgba(212,115,122,0.1)',
+            boxShadow: '0 10px 50px rgba(var(--accent-rgb),0.1)',
           }}
         >
-          <p style={{ color: 'var(--muted)', marginBottom: '2rem', fontSize: '14.5px' }}>
+          <p style={{ color: 'var(--muted)', marginBottom: '2rem', fontSize: '17.5px' }}>
             I&apos;m always open to interesting conversations, collaborations, internships, or just
             a friendly hello. Don&apos;t be shy!
           </p>
@@ -40,7 +40,7 @@ export default function Contact() {
               display: 'block',
               fontFamily: "'Playfair Display', serif",
               fontStyle: 'italic',
-              fontSize: '1.3rem',
+              fontSize: '1.4rem',
               color: 'var(--rose)',
               textDecoration: 'none',
               marginBottom: '2rem',
@@ -69,7 +69,7 @@ export default function Contact() {
                   border: '1.5px solid var(--border)',
                   borderRadius: '50px',
                   padding: '0.5rem 1.2rem',
-                  fontSize: '13px',
+                  fontSize: '17px',
                   color: 'var(--warm)',
                   fontWeight: 600,
                   textDecoration: 'none',

@@ -2,21 +2,48 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito:wght@300;400;500;600&family=Dancing+Script:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap');
 
+/* Blush & cream theme (previous). To switch back, uncomment this block
+   and comment out the mint theme below.
 :root {
   --cream: #fdf6f0;
   --blush: #f2c4c4;
   --blush-light: #fce8e8;
   --blush-deep: #e8a0a0;
-  --rose: #d4737a;
+  --rose: #b8545c;
   --brown: #7a4f4f;
-  --warm: #b07070;
+  --warm: #8a5252;
   --text: #4a3030;
-  --muted: #9a7070;
+  --muted: #6b4646;
   --card: #fff9f7;
   --border: #f0d8d8;
   --peach: #faebd7;
+  --accent-rgb: 212, 115, 122;
+  --soft-rgb: 242, 196, 196;
+  --bg-rgb: 253, 246, 240;
+}
+*/
+
+:root {
+  /* White & sage theme with coffee accents. Variable names kept from the blush
+     theme so components don't change: "blush*" are the faint sage tints, "rose"
+     is the coffee accent. Text uses coffee browns and near-black for contrast. */
+  --cream: #fbfcfa;
+  --blush: #d5e6dc;
+  --blush-light: #eef5f0;
+  --blush-deep: #a9c9b6;
+  --rose: #6f4a32;
+  --brown: #4a3020;
+  --warm: #7a5236;
+  --text: #1a1410;
+  --muted: #4e4037;
+  --card: #ffffff;
+  --border: #e2ebe5;
+  --peach: #f3ede6;
+  --accent-rgb: 111, 74, 50;
+  --soft-rgb: 213, 230, 220;
+  --bg-rgb: 251, 252, 250;
 }
 
 * {
@@ -33,7 +60,7 @@ body {
   background-color: var(--cream);
   color: var(--text);
   font-family: 'Nunito', sans-serif;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.8;
   overflow-x: hidden;
 }
